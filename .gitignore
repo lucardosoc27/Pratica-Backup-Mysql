@@ -1,0 +1,6 @@
+# Arquivos binarios internos do MySQL (Pratica 2) - nao faz sentido versionar
+backups/fisico/
+
+# Arquivos temporarios
+*.tmp
+*~

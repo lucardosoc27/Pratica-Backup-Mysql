@@ -1,0 +1,27 @@
+==================================================
+Inicio: ter 18 ago 2026 20:45:18 -03
+Origem: /home/lu/AulaBackup/dados
+Destino: /home/lu/AulaBackup/backups/arquivos/backup_2026-08-18_20-45-18
+sending incremental file list
+./
+criar_db_techestoque.sql
+
+Number of files: 2 (reg: 1, dir: 1)
+Number of created files: 1 (reg: 1)
+Number of deleted files: 0
+Number of regular files transferred: 1
+Total file size: 12.489 bytes
+Total transferred file size: 12.489 bytes
+Literal data: 12.489 bytes
+Matched data: 0 bytes
+File list size: 0
+File list generation time: 0,001 seconds
+File list transfer time: 0,000 seconds
+Total bytes sent: 12.627
+Total bytes received: 38
+
+sent 12.627 bytes  received 38 bytes  25.330,00 bytes/sec
+total size is 12.489  speedup is 0,99
+Resultado: sucesso. Codigo 0
+Termino: ter 18 ago 2026 20:45:18 -03
+==================================================

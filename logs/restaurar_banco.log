@@ -1,0 +1,17 @@
+==================================================
+Inicio da restauracao: ter 18 ago 2026 21:13:43 -03
+Arquivo usado: /home/lu/AulaBackup/backups/completo/db_techestoque_2026-08-18_21-08-26.sql
+
+--- Comparacao de registros ---
+Tabela           Original   Restaurado   Status
+categorias       5          5            OK
+fornecedores     5          5            OK
+produtos         20         20           OK
+entradas         10         10           OK
+itens_entrada    30         30           OK
+saidas           8          8            OK
+itens_saida      19         19           OK
+
+Resultado: restauracao validada com sucesso.
+Termino: ter 18 ago 2026 21:13:43 -03
+==================================================
